@@ -1,6 +1,6 @@
 - Figure-1 AWS Infrastructure Continuum:
 
-![Screenshot from 2023-05-28 01-53-00](https://github.com/mtulio/mtulio.labs/assets/3216894/cb43ddc1-4f54-44e1-8c71-49e98397c3a8)
+![AWS Infrastructure Continuum](https://github.com/mtulio/mtulio.labs/assets/3216894/b4e68d09-bc65-40f4-91aa-1f1cbdea06e6)
 
 
 - Figure-2 AWS Local Zones in OCP
