@@ -35,4 +35,10 @@
 
 ![ocp-aws-localzones-step5-ec2-bue-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/545342e3-8298-41d8-be4a-7542ab4d9e16)
 
+- Figure-10: Load Balancer created from the ingress
 
+![ocp-aws-localzones-step7-alb-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/7f4f1b0f-5470-403e-b93d-bdefabd6f1c1)
+
+- Figure-11: Target Group added the Local Zone node as a target
+
+![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/15cd5adb-d7d4-42c3-a1dc-249658667ebd)
