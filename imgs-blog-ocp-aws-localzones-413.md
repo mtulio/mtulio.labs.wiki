@@ -15,7 +15,7 @@
 
 ![ocp-aws-localzones-step1-cfn-vpc](https://github.com/mtulio/mtulio.labs/assets/3216894/08c01da3-416b-4a70-a253-a931086ea978)
 
-- Figure-5: CloudFormation Stack for Local Zone subnet in NYC
+- Figure-5: CloudFormation Stack for Local Zone subnet in us-east-1-nyc-1a
 
 ![ocp-aws-localzones-step2-cfn-subnet-nyc-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/e6e25f4f-b76d-4214-8639-9a9dc176ad5f)
 
@@ -26,4 +26,9 @@
 - Figure-7: OpenShift nodes created by the installer in AWS EC2 Console
 
 ![ocp-aws-localzones-step4-ocp-nodes-ec2](https://github.com/mtulio/mtulio.labs/assets/3216894/7d6c9c54-dc6e-41eb-84b4-7288533b7890)
+
+- Figure-8: CloudFormation Stack for Local Zone subnet in us-east-1-bue-1a
+
+![ocp-aws-localzones-step5-cfn-subnet-bue-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/486f4361-d8c3-4810-b5bb-0fd7a6c0fc46)
+
 
