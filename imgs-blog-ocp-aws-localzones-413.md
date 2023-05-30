@@ -43,3 +43,11 @@
 
 ![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/1951b6b9-4351-4b90-b467-b02002bb345b)
 
+- Figure-12: Average connect and total time with slower points based on the baseline (fastest)
+
+![ocp-aws-localzones-step8-aggregated-results](https://github.com/mtulio/mtulio.labs/assets/3216894/9250fb62-fd99-4c31-9d77-178c82e38cb7)
+
+- Figure-13: Client in NYC getting better experience accessing the NYC Local Zone, than the app in the region
+
+![ocp-aws-localzones-step8-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/85c059f3-cfe5-4381-a4b4-fba7cce976d2)
+
