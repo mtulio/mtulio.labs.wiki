@@ -3,11 +3,11 @@
 ![AWS Infrastructure Continuum](https://github.com/mtulio/mtulio.labs/assets/3216894/b4e68d09-bc65-40f4-91aa-1f1cbdea06e6)
 
 
-- Figure-2: AWS Local Zones in OCP
+- Figure-2: Architectures AWS Local Zones in OpenShift
 
 ![aws-local-zones-diagram-blog-hc drawio](https://github.com/mtulio/mtulio.labs/assets/3216894/06d75201-82dd-4c13-963f-9850e8fc7d34)
 
-- Figure-3: User Workloads in Local Zones
+- Figure-3: Workload example of user ingress traffic workloads using Local Zones
 
 ![aws-local-zones-diagram-ocp-lz-413-map drawio](https://github.com/mtulio/mtulio.labs/assets/3216894/2fe7ae42-5b1a-4f7c-9e95-f063489eadc6)
 
@@ -41,4 +41,5 @@
 
 - Figure-11: Target Group added the Local Zone node as a target
 
-![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/15cd5adb-d7d4-42c3-a1dc-249658667ebd)
+![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/1951b6b9-4351-4b90-b467-b02002bb345b)
+
