@@ -53,10 +53,18 @@
 
 ___
 
-## 4.14 only
+## 4.14
 
 - <p><center>Figure-2 OpenShift Cluster installed in us-east-1 extending nodes to Local Zone in New York</center></p>
 
 ![aws-local-zones-diagram-blog-hc-414-diagram drawio](https://github.com/mtulio/mtulio.labs/assets/3216894/6377e5ff-2489-46ce-8f1b-0f958f8c259a)
 
+- <p><center>Figure-7: OpenShift nodes created by the installer in AWS EC2 Console</center></p>
+
+![ocp-aws-localzones-step4-ocp-nodes-ec2](https://github.com/mtulio/mtulio.labs/assets/3216894/be37e2f6-f2cb-44e8-a5b5-c0961a603261)
+
+
+- <p><center>Figure-8: CloudFormation Stack for Local Zone subnet in us-east-1-bue-1a</center></p>
+
+![ocp-aws-localzones-step5-cfn-subnet-bue-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/6804bd3a-1104-4feb-9fa1-ca36a563e335)
 
