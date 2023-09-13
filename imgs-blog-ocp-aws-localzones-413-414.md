@@ -68,3 +68,17 @@ ___
 
 ![ocp-aws-localzones-step5-cfn-subnet-bue-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/6804bd3a-1104-4feb-9fa1-ca36a563e335)
 
+- <p><center>Figure-9: OpenShift nodes running in AWS Local Zones in EC2 Console</center></p>
+
+![ocp-aws-localzones-step5-ec2-bue-1a](https://github.com/mtulio/mtulio.labs/assets/3216894/74b19d65-e425-4c0a-8f45-a25e6449da46)
+
+
+- <p><center>Figure-10: Load Balancer created for the ingress using NYC Local Zone subnet</center></p>
+
+![ocp-aws-localzones-step7-alb-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/198527bf-773c-42b7-bcdc-30dc7a5a9aa9)
+
+- <p><center>Figure-11: Target Group added the Local Zone node as a target</center></p>
+
+![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/4129eef8-31cb-4373-822b-ec6b542cbce2)
+
+
