@@ -83,5 +83,6 @@ ___
 
 ## LZ -> Clients
 
-![Screenshot from 2023-10-06 12-34-15](https://github.com/mtulio/mtulio.labs/assets/3216894/1ca7391a-69b0-46c4-ae85-507b9cf6c201)
+![Screenshot from 2023-10-06 12-40-47](https://github.com/mtulio/mtulio.labs/assets/3216894/c5f36b1b-ac30-4495-82d6-6c4fb8f3d195)
+
 
