@@ -81,4 +81,7 @@ ___
 
 ![ocp-aws-localzones-step7-alb-tg-nyc](https://github.com/mtulio/mtulio.labs/assets/3216894/4129eef8-31cb-4373-822b-ec6b542cbce2)
 
+## LZ -> Clients
+
+![Screenshot from 2023-10-06 12-34-15](https://github.com/mtulio/mtulio.labs/assets/3216894/1ca7391a-69b0-46c4-ae85-507b9cf6c201)
 
