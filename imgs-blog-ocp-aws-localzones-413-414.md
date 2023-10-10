@@ -88,6 +88,5 @@ ___
 
 ### New Diagram without BUE
 
-![Screenshot from 2023-10-10 03-28-32](https://github.com/mtulio/mtulio.labs/assets/3216894/8343ae3d-028d-4370-9b3d-e30e2675762e)
-
+![Screenshot from 2023-10-10 03-32-59](https://github.com/mtulio/mtulio.labs/assets/3216894/1580de72-4383-4f2f-a715-2268bcface7b)
 
